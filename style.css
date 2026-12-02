@@ -1,0 +1,13 @@
+:root{--navy:#17324d;--blue:#2463a6;--sky:#eaf4ff;--gold:#ffc857;--ink:#203040;--muted:#5c6b78;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f5f8fc;color:var(--ink);line-height:1.65}
+header{background:linear-gradient(120deg,#17324d,#2463a6);color:white;padding:22px 7%;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font-size:1.45rem;font-weight:800}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-weight:700}nav a:hover{text-decoration:underline}
+.hero{padding:70px 7%;background:linear-gradient(120deg,#eaf4ff,#fff7df);text-align:center}.hero h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.15;color:var(--navy);margin:0 0 16px}.hero p{max-width:680px;margin:0 auto 24px;color:var(--muted);font-size:1.1rem}
+.btn{display:inline-block;background:var(--blue);color:white;text-decoration:none;padding:11px 19px;border-radius:9px;font-weight:700}.btn:hover{background:var(--navy)}
+main{max-width:1100px;margin:auto;padding:42px 6%}.section-title{color:var(--navy);font-size:1.8rem;margin:0 0 8px}.intro{color:var(--muted);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.card{background:white;border:1px solid #e1e9f2;border-radius:14px;padding:22px;box-shadow:0 5px 18px #17324d0b}.card h3{margin:0 0 8px;color:var(--navy)}.card p{color:var(--muted);margin:0 0 14px}
+.lesson{background:white;border-radius:14px;padding:24px;margin:18px 0;border:1px solid #e1e9f2}.lesson h2{color:var(--navy);margin-top:0}.lesson h3{color:var(--blue)}.back{display:inline-block;margin:22px 0;color:var(--blue);font-weight:700;text-decoration:none}
+.note{background:var(--sky);border-left:4px solid var(--blue);padding:12px 16px;border-radius:7px}
+footer{text-align:center;background:var(--navy);color:white;padding:24px 10px;margin-top:30px}footer p{margin:4px}
+ul{padding-left:23px}
+@media(max-width:600px){header{padding:18px 5%}.hero{padding:52px 5%}main{padding:32px 5%}nav{gap:12px}}
